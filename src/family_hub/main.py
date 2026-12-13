@@ -45,6 +45,7 @@ def main() -> None:
         reload=False,
         show=False,
         storage_secret=settings.storage_secret,
+        reconnect_timeout=settings.reconnect_timeout_seconds,
     )
 
 

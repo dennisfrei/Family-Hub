@@ -24,6 +24,7 @@ class Settings(BaseSettings):
     alembic_ini: Path = Path("alembic.ini")
     timezone: str = "Europe/Berlin"
     forwarded_prefix: str = ""
+    reconnect_timeout_seconds: int = 120
 
     jwt_secret: SecretStr | None = None
 
